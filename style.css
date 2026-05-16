@@ -1,0 +1,179 @@
+css
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Segoe UI, sans-serif;
+}
+
+body{
+background:#f8fafc;
+color:#1f2937;
+}
+
+
+/* Navbar */
+
+.navbar{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 60px;
+background:white;
+box-shadow:0 2px 10px rgba(0,0,0,0.05);
+}
+
+.logo{
+font-size:20px;
+font-weight:600;
+}
+
+.nav-links a{
+margin-left:25px;
+text-decoration:none;
+color:#374151;
+transition:.3s;
+}
+
+.nav-links a:hover{
+color:#2563eb;
+}
+
+
+/* Hero Section */
+
+.hero{
+height:80vh;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+background:#f8fafc;
+}
+
+.hero-content h1{
+font-size:40px;
+margin-bottom:15px;
+}
+
+.hero-content p{
+color:#6b7280;
+margin-bottom:25px;
+}
+
+
+/* Buttons */
+
+.hero-buttons{
+display:flex;
+justify-content:center;
+gap:15px;
+}
+
+.btn{
+padding:12px 28px;
+border-radius:6px;
+text-decoration:none;
+font-weight:500;
+transition:.3s;
+}
+
+.primary{
+background:#2563eb;
+color:white;
+}
+
+.primary:hover{
+background:#1d4ed8;
+}
+
+.secondary{
+background:#e5e7eb;
+color:#1f2937;
+}
+
+.secondary:hover{
+background:#d1d5db;
+}
+
+
+/* About */
+
+.about{
+padding:80px 60px;
+text-align:center;
+background:white;
+}
+
+.about h2{
+margin-bottom:20px;
+}
+
+.about p{
+max-width:600px;
+margin:auto;
+margin-bottom:40px;
+color:#6b7280;
+}
+
+.about-container{
+display:flex;
+justify-content:center;
+gap:25px;
+flex-wrap:wrap;
+}
+
+.about-box{
+background:#f9fafb;
+padding:30px;
+width:250px;
+border-radius:8px;
+transition:.3s;
+}
+
+.about-box:hover{
+transform:translateY(-5px);
+}
+
+
+/* Features */
+
+.features{
+padding:80px 60px;
+text-align:center;
+}
+
+.feature-container{
+display:flex;
+justify-content:center;
+gap:15px;
+flex-wrap:wrap;
+}
+
+.feature{
+background:white;
+padding:15px 25px;
+border-radius:6px;
+box-shadow:0 2px 10px rgba(0,0,0,0.05);
+transition:.3s;
+}
+
+.feature:hover{
+transform:translateY(-4px);
+}
+
+
+/* Responsive */
+
+@media(max-width:768px){
+
+.navbar{
+padding:20px;
+}
+
+.hero-content h1{
+font-size:28px;
+}
+
+}
+
